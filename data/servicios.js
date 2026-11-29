@@ -6,6 +6,57 @@ const CHURCH_URL = "https://www.wwjdchurch.com/servicio";
 
 const SERVICIOS = [
   {
+    "video": "https://www.youtube.com/watch?v=rYjcBOV2iH0",
+    "fecha": {
+      "es": "28 de noviembre de 2026",
+      "en": "November 28, 2026"
+    },
+    "titulo": {
+      "es": "Mi papel y mi personaje",
+      "en": "My Role and My Character"
+    },
+    "serie": {
+      "es": "Serie: Juan · Pr. Mario Ferro y Nelly Moreno",
+      "en": "Series: John · Pastors Mario Ferro & Nelly Moreno"
+    },
+    "pasaje": {
+      "es": "Juan 12:1-11",
+      "en": "John 12:1-11"
+    },
+    "idea": {
+      "es": "Basado en Juan 12:1-11, el pastor explicó que cada persona de la cena en Betania representa una actitud, y que todos podemos identificarnos con alguna de ellas. Cada creyente es como Lázaro: tiene un testimonio que contar para la gloria de Dios, y a medida que la fe madura podemos pasar a mejores personajes, aunque el de Jesús ya está ocupado. Se habló también de la salud; esto no es un consejo médico, así que consulta a tu médico.",
+      "en": "Based on John 12:1-11, the pastor explained that each person at the dinner in Bethany reflects an attitude, and we can all see ourselves in one of them. Every believer is like Lazarus: they have a testimony to share for God's glory, and as faith matures we can move to better roles, though Jesus' role is already taken. Health was also mentioned; this is not medical advice, so please consult your doctor."
+    },
+    "puntos": {
+      "es": [
+        "Los personajes de Juan 12:1-11 muestran actitudes: Lázaro se dejaba amar y es testimonio vivo; Marta sirve con amor; María da lo mejor de sí sin importarle el qué dirán; Judas critica y no aporta.",
+        "La multitud buscaba un milagro, y los líderes religiosos se llenaron de odio hasta querer matar a Lázaro. Una religión sin amor endurece el corazón.",
+        "Cada creyente es un Lázaro: tenemos que contar lo que Dios hizo en nuestra vida, para que el nombre de Jesús sea exaltado.",
+        "Podemos cambiar de personaje a medida que crecemos en la fe. Solo el lugar de Jesús ya está ocupado.",
+        "Hay que soltar el juicio, la murmuración, el rencor y la ofensa, y pedir perdón. La gratitud nos fortalece por dentro."
+      ],
+      "en": [
+        "The characters in John 12:1-11 show attitudes: Lazarus let himself be loved and is a living testimony; Martha served with love; Mary gave her best without worrying about what others would say; Judas criticized and contributed nothing.",
+        "The crowd came looking for a miracle, and the religious leaders filled with hatred to the point of wanting to kill Lazarus. Religion without love hardens the heart.",
+        "Every believer is a Lazarus: we must share what God has done in our lives so that the name of Jesus is exalted.",
+        "We can change characters as we grow in faith. Only Jesus' place is already taken.",
+        "We must let go of judgment, grumbling, resentment and offense, and ask for forgiveness. Gratitude strengthens us from within."
+      ]
+    },
+    "versiculo": {
+      "es": "\"Seis días antes de la pascua vino Jesús a Betania, donde estaba Lázaro, el que había estado muerto, y a quien había resucitado de los muertos.\" — Juan 12:1 (RVR1960)",
+      "en": "\"Six days before the Passover, Jesus came to Bethany, where Lazarus lived, whom he had raised from the dead.\" — John 12:1 (NIV)"
+    },
+    "pregunta": {
+      "es": "¿Con cuál personaje de Juan 12:1-11 te identificas hoy, y qué testimonio de Dios puedes compartir esta semana?",
+      "en": "Which character from John 12:1-11 do you see yourself in today, and what testimony of God's work can you share this week?"
+    },
+    "oracion": {
+      "es": "Padre, quiero que tu Palabra sea un espejo que me muestre lo que hago mal y lo que nos destruye a mí y a los que amo. Perdóname por mis pecados. Aquí estoy porque quiero cambiar, crecer y dar testimonio de lo que tú haces en mi vida. Sácame de toda hipocresía y religiosidad. Amén.",
+      "en": "Father, I want your Word to be a mirror that shows me what I do wrong and what destroys me and those I love. Forgive my sins. Here I am because I want to change, grow, and give testimony of what you do in my life. Free me from all hypocrisy and religiosity. Amen."
+    }
+  },
+  {
     "video": "https://www.youtube.com/watch?v=5OdvYbQ27Q4",
     "fecha": {
       "es": "Domingo 22 de noviembre de 2026",
