@@ -6,6 +6,57 @@ const CHURCH_URL = "https://www.wwjdchurch.com/servicio";
 
 const SERVICIOS = [
   {
+    "video": "https://www.youtube.com/watch?v=IqX60nyA51g",
+    "fecha": {
+      "es": "13 de diciembre de 2026",
+      "en": "December 13, 2026"
+    },
+    "titulo": {
+      "es": "Los equipos y los fanáticos",
+      "en": "Teams and Fans"
+    },
+    "serie": {
+      "es": "Serie: Juan · Pr. Mario Ferro & Nelly Moreno",
+      "en": "Series: John · Pastors Mario Ferro & Nelly Moreno"
+    },
+    "pasaje": {
+      "es": "Juan 12:19-26",
+      "en": "John 12:19-26"
+    },
+    "idea": {
+      "es": "Jesús habló de que había llegado la hora de ser glorificado, y la cruz, que parecía derrota, fue en realidad gloria. Como el grano de trigo que muere para dar fruto, Jesús da vida nueva a quien le sigue. El predicador comparó esto con cambiar de equipo: quien encuentra la cruz pasa del equipo de la muerte al de la vida.",
+      "en": "Jesus said the hour had come for him to be glorified, and the cross, which looked like defeat, was actually glory. Like a grain of wheat that dies to produce fruit, Jesus gives new life to those who follow him. The preacher compared this to changing teams: whoever finds the cross moves from the team of death to the team of life."
+    },
+    "puntos": {
+      "es": [
+        "Los griegos buscan a Jesús (Juan 12:20-22). Felipe y Andrés les ayudan a llegar a él. El predicador invitó a la iglesia a llevar personas a la obra de teatro y a compartir el evangelio con quienes no irían a una iglesia por sí mismos.",
+        "“Ha llegado la hora” (Juan 12:23). Jesús habla de su gloria, que llega por la cruz. Génesis 12:3 y Génesis 3:15 muestran que Dios cumplió su promesa a través de Jesús, descendiente de la mujer. La cruz es gloria, no derrota.",
+        "El grano de trigo (Juan 12:24). Si el grano no muere, queda solo; si muere, da mucho fruto. Dios usa lo que parece una pérdida para producir vida.",
+        "Seguir a Jesús (Juan 12:25-26). “Si alguno me sirve, sígame.” El predicador contó que cambió de equipos muchas veces, hasta que descubrió la cruz y se cambió al equipo de Jesús, que es el que gana.",
+        "Dios está con nosotros en las pruebas. Las circunstancias pasan, pero lo eterno permanece: Jesús dijo “No temas, yo estoy contigo”. Hablar de la gratitud fue una enseñanza espiritual, no un consejo médico."
+      ],
+      "en": [
+        "The Greeks seek Jesus (John 12:20-22). Philip and Andrew help them reach him. The preacher invited the church to bring people to the play and to share the gospel with those who would not come to church on their own.",
+        "“The hour has come” (John 12:23). Jesus speaks of his glory, which comes through the cross. Genesis 12:3 and Genesis 3:15 show God keeping his promise through Jesus, the offspring of the woman. The cross is glory, not defeat.",
+        "The grain of wheat (John 12:24). If the grain does not die, it remains alone; if it dies, it bears much fruit. God uses what looks like a loss to produce life.",
+        "Following Jesus (John 12:25-26). “If anyone serves me, they must follow me.” The preacher shared that he changed teams many times until he discovered the cross and switched to Jesus’s team, the one that wins.",
+        "God is with us in trials. Circumstances pass, but what is eternal remains: Jesus said “Do not be afraid, I am with you.” Speaking about gratitude was a spiritual teaching, not medical advice."
+      ]
+    },
+    "versiculo": {
+      "es": "\"De cierto, de cierto os digo que si el grano de trigo no cae en la tierra y muere, queda solo; pero si muere, lleva mucho fruto.\" — Juan 12:24",
+      "en": "\"Very truly I tell you, unless a kernel of wheat falls to the ground and dies, it remains only a single seed. But if it dies, it produces many seeds.\" — John 12:24"
+    },
+    "pregunta": {
+      "es": "Si el grano de trigo da fruto cuando muere, ¿qué parte de tu vida necesitas entregar a Dios para que dé fruto? ¿Has cambiado de “equipo” alguna vez en tu vida espiritual?",
+      "en": "If a grain of wheat bears fruit when it dies, what part of your life do you need to give to God so that it can bear fruit? Have you ever changed “teams” in your spiritual life?"
+    },
+    "oracion": {
+      "es": "Padre, hoy quiero que hagas un milagro en mi ser. Confieso con mi boca que Jesús es mi Señor y creo que resucitó de los muertos. Gracias por llamarme, por escogerme, por sanarme, por salvarme y por cambiarme. Ayúdame a seguir a Jesús cada día. Amén.",
+      "en": "Father, today I want you to do a miracle in my being. I confess with my mouth that Jesus is my Lord, and I believe that he rose from the dead. Thank you for calling me, choosing me, healing me, saving me, and changing me. Help me to follow Jesus every day. Amen."
+    }
+  },
+  {
     "video": "https://www.youtube.com/watch?v=rYjcBOV2iH0",
     "fecha": {
       "es": "28 de noviembre de 2026",
